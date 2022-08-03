@@ -7,8 +7,8 @@ O **WarTank** é um jogo casual de batalha de tanques.
 O **WarTank** visa proporcionar uma arena para enfrentar amigos em um jogo multiplayer com modelagem low poly e visual agradável. Agarrando-se a ideia de entretenimento rápido e casual.
 
 ##  Time
-* Antonio Lisbôa De Melo Neto
-* Antonio Carlos Soares Prudencio
-* Isaac Augusto Santana Brito
-* Larissa Dos Santos Brasil
-* Paulo André Moura Dos Santos
+* Antonio Lisbôa De Melo Neto - [Note45](https://github.com/Note45)
+* Antonio Carlos Soares Prudencio- [acsprudencio](https://github.com/acsPrudencio)
+* Isaac Augusto Santana Brito - [IsaacAugusto](https://github.com/IsaacAugusto)
+* Larissa Dos Santos Brasil - [Blarissa](https://github.com/Blarissa)
+* Paulo André Moura Dos Santos - [PauloAndr](https://github.com/PauloAndr)
