@@ -2,7 +2,7 @@
 
 ## Padrão utilizado
 
-![State Pattern](https://refactoring.guru/design-patterns/state)
+![State Pattern](https://refactoring.guru/images/patterns/content/state/state-en.png?id=c323fb8c54e2d57bebf4806c087afb07)
 
 O padrão de projeto adotado no desenvolvimento será o State Pattern. Nele, é utilizado uma maquina de destados para determinar quais comportamentos serão executados de acordo com um determinado estado. O padrão encapsula os estados em classes separadas e delega as tarefas para o objeto que representa o estado atual.
 
