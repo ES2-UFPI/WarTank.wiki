@@ -3,12 +3,18 @@ Essa é a página inicial do projeto WarTank! Aqui você encontrará informaçõ
 # WarTank
 O **WarTank** é um jogo casual de batalha de tanques. 
 
-##  Objetivo
+## Objetivo
 O **WarTank** visa proporcionar uma arena para enfrentar amigos em um jogo multiplayer com modelagem low poly e visual agradável. Agarrando-se a ideia de entretenimento rápido e casual.
 
-##  Time
+## Time
 * Antonio Lisbôa De Melo Neto - [Note45](https://github.com/Note45)
 * Antonio Carlos Soares Prudencio - [acsprudencio](https://github.com/acsPrudencio)
 * Isaac Augusto Santana Brito - [IsaacAugusto](https://github.com/IsaacAugusto)
 * Larissa Dos Santos Brasil - [Blarissa](https://github.com/Blarissa)
 * Paulo André Moura Dos Santos - [PauloAndr](https://github.com/PauloAndr)
+
+## Arquitetura do Software
+* [Visão geral](https://github.com/Note45](https://github.com/ES2-UFPI/WarTank/wiki/Vis%C3%A3o-geral))
+* [Detalhamento dos Módulos](https://github.com/acsPrudencio](https://github.com/ES2-UFPI/WarTank/wiki/Detalhamento-dos-Modulos))
+* [Diagrama de Implantação](https://github.com/ES2-UFPI/WarTank/wiki/Diagrama-de-Implanta%C3%A7%C3%A3o)
+* [Definição Tecnológica](https://github.com/ES2-UFPI/WarTank/wiki/Defini%C3%A7%C3%A3o-Tecnol%C3%B3gica)
