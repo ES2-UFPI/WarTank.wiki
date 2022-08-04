@@ -13,6 +13,10 @@ O **WarTank** visa proporcionar uma arena para enfrentar amigos em um jogo multi
 * Larissa Dos Santos Brasil - [Blarissa](https://github.com/Blarissa)
 * Paulo André Moura Dos Santos - [PauloAndr](https://github.com/PauloAndr)
 
+## Documentos
+* [Especifição dos Requisitos do Software - ERSW](https://docs.google.com/document/d/1bo4vPAqsOiwjUe1vEkPWfHUHjNotmtNBEv3wM-od63E/edit?usp=sharing)
+* [Product Backlog](https://docs.google.com/spreadsheets/d/1vOJ4U9xVdRRs87HgqF_mvudQzgQq8q1Xxft3F45mF1Q/edit?usp=sharing)
+
 ## Arquitetura do Software
 * [Visão geral](https://github.com/ES2-UFPI/WarTank/wiki/Vis%C3%A3o-geral)
 * [Detalhamento dos Módulos](https://github.com/ES2-UFPI/WarTank/wiki/Detalhamento-dos-Modulos)
