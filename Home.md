@@ -6,6 +6,12 @@ O **WarTank** é um jogo casual de batalha de tanques.
 ## Objetivo
 O **WarTank** visa proporcionar uma arena para enfrentar amigos em um jogo multiplayer com modelagem low poly e visual agradável. Agarrando-se a ideia de entretenimento rápido e casual.
 
+### Lobby
+O jogador vai vizualizar uma lista de salas em espera , vai fazer a escolha do tank e se juntar a uma sala. 
+
+### Partidas
+Ao começar uma partida o jogador vai atacar seus inimigos e tentar se protejer contra os ataques dos inimigos, devem também coletar power ups presentes no mapa para melhorar seu tank. Os jogadores devem ser capazes de duelar entre si em uma arena até esgotarem as vidas uns dos outros, o último jogador de pé vence.
+
 ## Time
 * Antonio Lisbôa De Melo Neto - [Note45](https://github.com/Note45)
 * Antonio Carlos Soares Prudencio - [acsprudencio](https://github.com/acsPrudencio)
