@@ -14,8 +14,8 @@ O **WarTank** visa proporcionar uma arena para enfrentar amigos em um jogo multi
 * Paulo André Moura Dos Santos - [PauloAndr](https://github.com/PauloAndr)
 
 ## Arquitetura do Software
-* [Visão geral](https://github.com/Note45](https://github.com/ES2-UFPI/WarTank/wiki/Vis%C3%A3o-geral)
-* [Detalhamento dos Módulos](https://github.com/acsPrudencio](https://github.com/ES2-UFPI/WarTank/wiki/Detalhamento-dos-Modulos)
+* [Visão geral](https://github.com/ES2-UFPI/WarTank/wiki/Vis%C3%A3o-geral)
+* [Detalhamento dos Módulos](https://github.com/ES2-UFPI/WarTank/wiki/Detalhamento-dos-Modulos)
 * [Diagrama de Implantação](https://github.com/ES2-UFPI/WarTank/wiki/Diagrama-de-Implanta%C3%A7%C3%A3o)
 * [Definição Tecnológica](https://github.com/ES2-UFPI/WarTank/wiki/Defini%C3%A7%C3%A3o-Tecnol%C3%B3gica)
 
