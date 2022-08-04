@@ -8,7 +8,7 @@ O **WarTank** visa proporcionar uma arena para enfrentar amigos em um jogo multi
 
 ##  Time
 * Antonio Lisbôa De Melo Neto - [Note45](https://github.com/Note45)
-* Antonio Carlos Soares Prudencio- [acsprudencio](https://github.com/acsPrudencio)
+* Antonio Carlos Soares Prudencio - [acsprudencio](https://github.com/acsPrudencio)
 * Isaac Augusto Santana Brito - [IsaacAugusto](https://github.com/IsaacAugusto)
 * Larissa Dos Santos Brasil - [Blarissa](https://github.com/Blarissa)
 * Paulo André Moura Dos Santos - [PauloAndr](https://github.com/PauloAndr)
