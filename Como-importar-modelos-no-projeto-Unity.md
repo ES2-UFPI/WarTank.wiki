@@ -1,1 +1,3 @@
+Nesse tutorial vamos aprender como podemos importar modelos para dentro de um projeto da Unity. Antes de seguir para o tutorial é necessário entender o que é um modelo. Um modelo nada mais é do que a representação de um objeto do mundo real dentro do jogo, como por exemplo pedras, carro, pessoas, entre outras coisas. É possivel realizar diversas coisas utilizando modelos, mas o mais interessante é que você pode obter modelos prontos diretamente da internet. Abaixo está anexado o vídeo do passo a passo de onde obter os modelos prontos e como realizar a importação. 
+
 Link do vídeo: https://youtu.be/z_BTf-vy9x8
