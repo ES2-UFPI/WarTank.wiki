@@ -41,6 +41,11 @@ Baseado no curso [Create with Code](https://learn.unity.com/course/create-with-c
 
 Arquivo utilizado no tutorial [Prototype 1 - Starter Files.zip](https://connect-prd-cdn.unity.com/20210923/c709e76b-3e93-4140-8675-f694b9f04399/Prototype%201%20-%20Starter%20Files.zip)
 
+## Como importar modelo no projeto Unity
+Nesse tutorial vamos aprender como podemos importar modelos para dentro de um projeto da Unity. Antes de seguir para o tutorial é necessário entender o que é um modelo. Um modelo nada mais é do que a representação de um objeto do mundo real dentro do jogo, como por exemplo pedras, carro, pessoas, entre outras coisas. É possivel realizar diversas coisas utilizando modelos, mas o mais interessante é que você pode obter modelos prontos diretamente da internet. Abaixo está anexado o vídeo do passo a passo de onde obter os modelos prontos e como realizar a importação. 
+
+Link do vídeo: https://youtu.be/z_BTf-vy9x8
+
 ## Como colocar áudio em objetos de um projeto Unity
 
 Com os 6 passos abaixo será possível adicionar áudio aos objetos de um projeto Unity:
