@@ -1,8 +1,12 @@
+## Sobre o Unity Hub
 
+Unity Hub é uma ferramenta poderosa que permite você gerenciar as versões da unity na sua máquina, além de adicionar licença, módulos, ter acesso a tutoriais e samples para fácil aprendizado.
+
+Segue um tutorial simples falando sobre: [Unity Hub](https://youtu.be/FYmk-MX_tPk)
 
 ## Como baixar e instalar a Unity
 
-Tutoria de como instalar e configurar a conta na Unity   
+Tutorial de como instalar e configurar a conta na Unity   
 Click aqui para assistir: [Link](https://youtu.be/YDMfmHCFYbo)
 
 Ou siga os passos abaixo.
