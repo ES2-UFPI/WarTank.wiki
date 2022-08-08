@@ -30,5 +30,7 @@ Ao começar uma partida o jogador vai atacar seus inimigos e tentar se protejer 
 * [Definição Tecnológica](https://github.com/ES2-UFPI/WarTank/wiki/Defini%C3%A7%C3%A3o-Tecnol%C3%B3gica)
 
 ## Tutoriais
+### Unity
 * [Como baixar e instalar a Unity](https://github.com/ES2-UFPI/WarTank/wiki/Tutoriais)
+* [Como importar modelos para o projeto Unity](https://github.com/ES2-UFPI/WarTank/wiki/Como-importar-modelos-no-projeto-Unity)
 
