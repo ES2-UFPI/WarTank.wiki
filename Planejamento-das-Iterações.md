@@ -12,7 +12,7 @@ Descrição | Valor
 -- | --
 Data de Início | 09/08/2022
 Data de Término | 23/08/2022
-Total de Pontos | --
+Total de Pontos | 36
 Duração | 14 dias
 Líder | Isaac Augusto
 
@@ -32,12 +32,12 @@ Desenvolvedor e Avaliador | Larissa Brasil
 
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | -- | --
-1 - Multijogador | Importar Fusion SDK | #6 | 3 | Isaac Augusto |  
-2 - Tech Dev | Criar camada de inputs | #5 | 3 | Paulo André |  
-3 - Tech Art | Importar modelo do jogador | #4 | 2 | Larissa |  
-4 - Gameplay | Criar mecanica básica de movimentação dos tanques | #3 | 13 | Antonio Lisbôa
-5 - Gameplay | Criar mapa do jogo | #1 | 2 | Antonio Carlos |
-6 - Gameplay | Criar mecânica de tiro dos tanques | #7 | 13 | Isaac Augusto |
+1 - Multijogador | Importar Fusion SDK | [#6](https://github.com/ES2-UFPI/WarTank/issues/6) | 3 | Isaac Augusto |  
+2 - Tech Dev | Criar camada de inputs | [#5](https://github.com/ES2-UFPI/WarTank/issues/5) | 3 | Paulo André |  
+3 - Tech Art | Importar modelo do jogador | [#4](https://github.com/ES2-UFPI/WarTank/issues/4) | 2 | Larissa |  
+4 - Gameplay | Criar mecanica básica de movimentação dos tanques | [#3](https://github.com/ES2-UFPI/WarTank/issues/3) | 13 | Antonio Lisbôa
+5 - Gameplay | Criar mapa do jogo | [#1](https://github.com/ES2-UFPI/WarTank/issues/1) | 2 | Antonio Carlos |
+6 - Gameplay | Criar mecânica de tiro dos tanques | [#7](https://github.com/ES2-UFPI/WarTank/issues/7) | 13 | Isaac Augusto |
 ... | ... | ... | ... | ... |  
 
 ## Avaliação do desempenho
