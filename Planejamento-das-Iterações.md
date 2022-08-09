@@ -32,7 +32,12 @@ Desenvolvedor e Avaliador | Larissa Brasil
 
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | -- | --
-1 - Gameplay | Criar mapa dojogo | #1 | 2 | Antonio Carlos |  
+1 - Multijogador | Importar Fusion SDK | #6 | 3 | Isaac Augusto |  
+2 - Tech Dev | Criar camada de inputs | #5 | 3 | Paulo André |  
+3 - Tech Art | Importar modelo do jogador | #4 | 2 | Larissa |  
+4 - Gameplay | Criar mecanica básica de movimentação dos tanques | #3 | 13 | Antonio Lisbôa
+5 - Gameplay | Criar mapa do jogo | #1 | 2 | Antonio Carlos |
+6 - Gameplay | Criar mecânica de tiro dos tanques | #7 | 13 | Isaac Augusto |
 ... | ... | ... | ... | ... |  
 
 ## Avaliação do desempenho
