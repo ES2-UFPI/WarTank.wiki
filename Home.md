@@ -22,6 +22,7 @@ Ao começar uma partida o jogador vai atacar seus inimigos e tentar se protejer 
 ## Documentos
 * [Especifição dos Requisitos do Software - ERSW](https://docs.google.com/document/d/1bo4vPAqsOiwjUe1vEkPWfHUHjNotmtNBEv3wM-od63E/edit?usp=sharing)
 * [Product Backlog](https://docs.google.com/spreadsheets/d/1vOJ4U9xVdRRs87HgqF_mvudQzgQq8q1Xxft3F45mF1Q/edit?usp=sharing)
+* [Planejamento das interações](https://github.com/ES2-UFPI/WarTank/wiki/Planejamento-das-Itera%C3%A7%C3%B5es)
 
 ## Arquitetura do Software
 * [Visão geral](https://github.com/ES2-UFPI/WarTank/wiki/Vis%C3%A3o-geral)
