@@ -12,7 +12,7 @@ Descrição | Valor
 -- | --
 Data de Início | 09/08/2022
 Data de Término | 23/08/2022
-Total de Pontos | 36
+Total de Pontos | 45
 Duração | 14 dias
 Líder | Isaac Augusto
 
