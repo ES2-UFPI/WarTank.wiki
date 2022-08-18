@@ -38,6 +38,9 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 4 - Gameplay | Criar mecanica básica de movimentação dos tanques | [#3](https://github.com/ES2-UFPI/WarTank/issues/3) | 13 | Antonio Lisbôa
 5 - Gameplay | Criar mapa do jogo | [#1](https://github.com/ES2-UFPI/WarTank/issues/1) | 2 | Antonio Carlos |
 6 - Gameplay | Criar mecânica de tiro dos tanques | [#7](https://github.com/ES2-UFPI/WarTank/issues/7) | 13 | Isaac Augusto |
+7 - Tech Art | Criar prefab do jogador | [#29] https://github.com/ES2-UFPI/WarTank/issues/29 | 3 | Antônio Carlos |
+8 - Tech Art | Criar partículas de fumaça | [#28] https://github.com/ES2-UFPI/WarTank/issues/28 | 3 | Larissa |
+9 - Tech Art | Criar partículas de rastro | [#27] https://github.com/ES2-UFPI/WarTank/issues/27 | 3 | Larissa |
 ... | ... | ... | ... | ... |  
 
 ## Avaliação do desempenho
