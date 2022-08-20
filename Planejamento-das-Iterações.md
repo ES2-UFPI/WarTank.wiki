@@ -47,11 +47,11 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 
 Membro | Desempenho | Avaliação
 -- | -- | --
-Antonio Lisbôa | ... | ...
-Antonio Carlos | ... | ...
-Paulo André | ... | ...
-Isaac Augusto | ... | ...
-Larissa Brasil | ... | ...
+Antonio Lisbôa | 13/13 | 0.9
+Antonio Carlos | 5/5 | 0.9
+Paulo André | 6/6 | 0.9
+Isaac Augusto | 16/16 | 1.4
+Larissa Brasil | 5/5 | 0.9
 
 ##  Sprint Review
 ### Planejado
