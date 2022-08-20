@@ -35,12 +35,12 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 1 - Multijogador | Importar Fusion SDK | [#6](https://github.com/ES2-UFPI/WarTank/issues/6) | 3 | Isaac Augusto | OK 
 2 - Tech Dev | Criar camada de inputs | [#5](https://github.com/ES2-UFPI/WarTank/issues/5) | 3 | Paulo André | OK 
 3 - Tech Art | Importar modelo do jogador | [#4](https://github.com/ES2-UFPI/WarTank/issues/4) | 2 | Larissa | OK 
-4 - Gameplay | Criar mecanica básica de movimentação dos tanques | [#3](https://github.com/ES2-UFPI/WarTank/issues/3) | 13 | Antonio Lisbôa |
+4 - Gameplay | Criar mecanica básica de movimentação dos tanques | [#3](https://github.com/ES2-UFPI/WarTank/issues/3) | 13 | Antonio Lisbôa | OK
 5 - Gameplay | Criar mapa do jogo | [#1](https://github.com/ES2-UFPI/WarTank/issues/1) | 2 | Antonio Carlos | OK
-6 - Gameplay | Criar mecânica de tiro dos tanques | [#7](https://github.com/ES2-UFPI/WarTank/issues/7) | 13 | Isaac Augusto | 
+6 - Gameplay | Criar mecânica de tiro dos tanques | [#7](https://github.com/ES2-UFPI/WarTank/issues/7) | 13 | Isaac Augusto | OK
 7 - Tech Art | Criar prefab do jogador | [#29](https://github.com/ES2-UFPI/WarTank/issues/29) | 3 | Antônio Carlos | OK
-8 - Tech Art | Criar partículas de fumaça | [#28](https://github.com/ES2-UFPI/WarTank/issues/28) | 3 | Larissa |
-9 - Tech Art | Criar partículas de rastro | [#27](https://github.com/ES2-UFPI/WarTank/issues/27) | 3 | Larissa |
+8 - Tech Art | Criar partículas de fumaça | [#28](https://github.com/ES2-UFPI/WarTank/issues/28) | 3 | Larissa e Paulo André | OK
+9 - Tech Art | Criar partículas de rastro | [#27](https://github.com/ES2-UFPI/WarTank/issues/27) | 3 | Larissa e Paulo André | OK
 ... | ... | ... | ... | ... |  
 
 ## Avaliação do desempenho
