@@ -55,9 +55,21 @@ Larissa Brasil | 5/5 | 0.9
 
 ##  Sprint Review
 ### Planejado
-...
+
+- Importar Fusion SDK 
+- Criar camada de input
+- Importar modelo do jo
+- Criar mecanica básica de movimentação dos tanques 
+- Criar mapa do jogo 
+- Criar mecânica de tiro dos tanques 
+- Criar prefab do jogador 
+- Criar partículas de fumaça 
+- Criar partículas de rastro 
+
 ### Implementado
-...
+
+- Todas as tarefas que foram selecionadas foram concluidas.
+
 ## Sprint Retrospective
 ### Problemas
 ...
