@@ -72,9 +72,14 @@ Larissa Brasil | 5/5 | 0.9
 
 ## Sprint Retrospective
 ### Problemas
-...
+
+- A construção do sprint backlog foi realizada de maneira equivocada, sendo assim, foi possivel observar que faltou tasks ao final da sprint. 
+- Algumas tarefas foram definidas durante o desenvolvimento da sprint, o que pode trazer problemas de planejamento no futuro.
+
 ### Ações
-...
+
+- Selecionar melhor a quantidade de atividades que serão realizadas na sprint. 
+- Analisar melhor a distribuição de story points durante o planning poker.
 
 
 
