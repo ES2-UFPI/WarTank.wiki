@@ -116,7 +116,7 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 2 - Multijogador | Criar sistema para partidas online | [#21](https://github.com/ES2-UFPI/WarTank/issues/21) | 8 | Isaac Augusto | --
 3 - Tech Dev | Criar menu de partida | [#15](https://github.com/ES2-UFPI/WarTank/issues/15) | 5 | -- | -- 
 4 - Tech Dev | Criar fim de partida | [#10](https://github.com/ES2-UFPI/WarTank/issues/10) | 3 | Isaac Augusto | -- 
-5 - Tech Dev | Criar Comportamento do objeto do jogador | [#22](https://github.com/ES2-UFPI/WarTank/issues/22) | 8 | Isaac Augusto | -- 
+5 - Tech Dev | Criar Comportamento do objeto do jogador | [#22](https://github.com/ES2-UFPI/WarTank/issues/22) | 8 | Isaac Augusto e Antonio Lisbôa| -- 
 6 - Tech Dev | Criar setup da framework de testes do projeto | [#39](https://github.com/ES2-UFPI/WarTank/issues/39) | 8 | Antonio Lisbôa | -- 
 7 - Tech Dev | Implementar efeitos sonoros | [#11](https://github.com/ES2-UFPI/WarTank/issues/11) | 5 | Paulo André | -- 
 8 - Tech Dev | Teste unitário ao sistema de movimentos do jogador | [#41](https://github.com/ES2-UFPI/WarTank/issues/41) | 5 | -- | -- 
