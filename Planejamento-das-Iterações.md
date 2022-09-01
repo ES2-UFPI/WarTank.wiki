@@ -92,7 +92,7 @@ Descrição | Valor
 -- | --
 Data de Início | 01/09/2022
 Data de Término | 15/09/2022
-Total de Pontos | 63
+Total de Pontos | 66
 Duração | 14 dias
 Líder | Paulo André
 
@@ -112,8 +112,8 @@ Desenvolvedor e Avaliador | Larissa Brasil
 
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | -- | --
-1 - Multijogador | Criar lógica de criar partidas | [#8]https://github.com/ES2-UFPI/WarTank/issues/8 | 5 | Isaac Augusto | -- 
-2 - Multijogador | Criar sistema para partidas online | [#21]https://github.com/ES2-UFPI/WarTank/issues/21 | 8 | Isaac Augusto | --
+1 - Multijogador | Criar lógica de criar partidas | [#8](https://github.com/ES2-UFPI/WarTank/issues/8) | 5 | Isaac Augusto | -- 
+2 - Multijogador | Criar sistema para partidas online | [#21](https://github.com/ES2-UFPI/WarTank/issues/21) | 8 | Isaac Augusto | --
 3 - Tech Dev | Criar menu de partida | [#15](https://github.com/ES2-UFPI/WarTank/issues/15) | 5 | -- | -- 
 4 - Tech Dev | Criar fim de partida | [#10](https://github.com/ES2-UFPI/WarTank/issues/10) | 3 | Isaac Augusto | -- 
 5 - Tech Dev | Criar Comportamento do objeto do jogador | [#22](https://github.com/ES2-UFPI/WarTank/issues/22) | 8 | Isaac Augusto | -- 
