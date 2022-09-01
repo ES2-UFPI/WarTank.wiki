@@ -91,7 +91,7 @@ Larissa Brasil | 5/5 | 0.9
 Descrição | Valor
 -- | --
 Data de Início | 01/09/2022
-Data de Término | 15/09/2022
+Data de Término | 16/09/2022
 Total de Pontos | 66
 Duração | 14 dias
 Líder | Paulo André
