@@ -82,7 +82,81 @@ Larissa Brasil | 5/5 | 0.9
 - Analisar melhor a distribuição de story points durante o planning poker.
 
 
+Data | Versão | Descrição | Ator
+-- | -- | -- | --
+09/08/2022 | 0.1 | Sprint 1: Planejamento | Isaac Augusto
+01/09/2022 | 0.1 | Sprint 2: Planejamento | Paulo André
 
+# 2ª Iteração
+
+## Informações do Sprint
+
+Descrição | Valor
+-- | --
+Data de Início | 01/09/2022
+Data de Término | 15/09/2022
+Total de Pontos | 63
+Duração | 14 dias
+Líder | Paulo André
+
+## Papéis 
+
+Papel | Nome
+-- | --
+Desenvolvedor e Avaliador | Antonio Lisbôa 
+Desenvolvedor e Avaliador | Antonio Carlos 
+Desenvolvedor e Avaliador | Paulo André
+Desenvolvedor e Avaliador | Isaac Augusto
+Desenvolvedor e Avaliador | Larissa Brasil
+
+## História Planejada do Sprint
+
+### História Planejada do Sprint</h2>
+
+Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
+-- | -- | -- | -- | -- | --
+1 - Multijogador | Criar lógica de criar partidas | [#8]https://github.com/ES2-UFPI/WarTank/issues/8 | 5 | Isaac Augusto | -- 
+2 - Multijogador | Criar sistema para partidas online | [#21]https://github.com/ES2-UFPI/WarTank/issues/21 | 8 | Isaac Augusto | --
+3 - Tech Dev | Criar menu de partida | [#15](https://github.com/ES2-UFPI/WarTank/issues/15) | 5 | -- | -- 
+4 - Tech Dev | Criar fim de partida | [#10](https://github.com/ES2-UFPI/WarTank/issues/10) | 3 | Isaac Augusto | -- 
+5 - Tech Dev | Criar Comportamento do objeto do jogador | [#22](https://github.com/ES2-UFPI/WarTank/issues/22) | 8 | Isaac Augusto | -- 
+6 - Tech Dev | Criar setup da framework de testes do projeto | [#39](https://github.com/ES2-UFPI/WarTank/issues/39) | 8 | Antonio Lisbôa | -- 
+7 - Tech Dev | Implementar efeitos sonoros | [#11](https://github.com/ES2-UFPI/WarTank/issues/11) | 5 | Paulo André | -- 
+8 - Tech Dev | Teste unitário ao sistema de movimentos do jogador | [#41](https://github.com/ES2-UFPI/WarTank/issues/41) | 5 | -- | -- 
+9 - Tech Dev | Teste unitário ao sistema de disparo do tanque | [#42](https://github.com/ES2-UFPI/WarTank/issues/42) | 5 | -- | --
+10 - Tech Dev | Teste unitário ao comportamento do objeto do player | [#43](https://github.com/ES2-UFPI/WarTank/issues/43) | 5 | -- | --
+11 - Tech Dev | Implementar modelo definitivo da arena  | [#39](https://github.com/ES2-UFPI/WarTank/issues/39) | 5 | Antonio Lisbôa | --
+12 - Tech Art | Pesquisar efeitos sonoros | [#37](https://github.com/ES2-UFPI/WarTank/issues/37) | 2 | Antonio Carlos | -- 
+13 - Tech Art | Pesquisar modelos de props | [#38](https://github.com/ES2-UFPI/WarTank/issues/38) | 2 | Larissa Brasil | -- 
+... | ... | ... | ... | ... |  
+
+## Avaliação do desempenho
+
+Membro | Desempenho | Avaliação
+-- | -- | --
+Antonio Lisbôa | -- | --
+Antonio Carlos | -- | --
+Paulo André | -- | --
+Isaac Augusto | -- | --
+Larissa Brasil | -- | --
+
+##  Sprint Review
+### Planejado
+
+...
+
+### Implementado
+
+...
+
+## Sprint Retrospective
+### Problemas
+
+...
+
+### Ações
+
+...
 
 
 
