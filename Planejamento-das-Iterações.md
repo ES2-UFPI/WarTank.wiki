@@ -3,6 +3,8 @@
 Data | Versão | Descrição | Ator
 -- | -- | -- | --
 09/08/2022 | 0.1 | Sprint 1: Planejamento | Isaac Augusto
+23/08/2022 | 0.2 | Sprint 1: Revisão e Retrospectiva | Isaac Augusto
+01/09/2022 | 0.3 | Sprint 2: Planejamento | Paulo André
 
 # 1ª Iteração
 
@@ -81,11 +83,6 @@ Larissa Brasil | 5/5 | 0.9
 - Selecionar melhor a quantidade de atividades que serão realizadas na sprint. 
 - Analisar melhor a distribuição de story points durante o planning poker.
 
-
-Data | Versão | Descrição | Ator
--- | -- | -- | --
-09/08/2022 | 0.1 | Sprint 1: Planejamento | Isaac Augusto
-01/09/2022 | 0.1 | Sprint 2: Planejamento | Paulo André
 
 # 2ª Iteração
 
