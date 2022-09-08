@@ -114,17 +114,17 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | -- | --
 1 - Multijogador | Criar lógica de criar partidas | [#8](https://github.com/ES2-UFPI/WarTank/issues/8) | 5 | Isaac Augusto e Paulo André | OK 
 2 - Multijogador | Criar sistema para partidas online | [#21](https://github.com/ES2-UFPI/WarTank/issues/21) | 8 | Isaac Augusto | --
-3 - Tech Dev | Criar Lobby para partida | [#15](https://github.com/ES2-UFPI/WarTank/issues/15) | 5 | -- | -- 
+3 - Tech Dev | Criar Lobby para partida | [#15](https://github.com/ES2-UFPI/WarTank/issues/15) | 5 | Larissa Brasil | -- 
 4 - Tech Dev | Criar fim de partida | [#10](https://github.com/ES2-UFPI/WarTank/issues/10) | 3 | Isaac Augusto | -- 
 5 - Tech Dev | Criar Comportamento do objeto do jogador | [#22](https://github.com/ES2-UFPI/WarTank/issues/22) | 8 | Isaac Augusto e Antonio Lisbôa| -- 
 6 - Tech Dev | Criar setup da framework de testes do projeto | [#39](https://github.com/ES2-UFPI/WarTank/issues/39) | 8 | Antonio Lisbôa | -- 
 7 - Tech Dev | Implementar efeitos sonoros | [#11](https://github.com/ES2-UFPI/WarTank/issues/11) | 5 | Paulo André | -- 
-8 - Tech Dev | Teste unitário ao sistema de movimentos do jogador | [#41](https://github.com/ES2-UFPI/WarTank/issues/41) | 5 | -- | -- 
-9 - Tech Dev | Teste unitário ao sistema de disparo do tanque | [#42](https://github.com/ES2-UFPI/WarTank/issues/42) | 5 | -- | --
-10 - Tech Dev | Teste unitário ao comportamento do objeto do player | [#43](https://github.com/ES2-UFPI/WarTank/issues/43) | 5 | -- | --
+8 - Tech Dev | Teste unitário ao sistema de movimentos do jogador | [#41](https://github.com/ES2-UFPI/WarTank/issues/41) | 5 | Paulo André | -- 
+9 - Tech Dev | Teste unitário ao sistema de disparo do tanque | [#42](https://github.com/ES2-UFPI/WarTank/issues/42) | 5 | Larissa Brasil | --
+10 - Tech Dev | Teste unitário ao comportamento do objeto do player | [#43](https://github.com/ES2-UFPI/WarTank/issues/43) | 5 | Antonio Carlos | --
 11 - Tech Dev | Implementar modelo definitivo da arena  | [#39](https://github.com/ES2-UFPI/WarTank/issues/39) | 5 | Antonio Lisbôa | --
-12 - Tech Art | Pesquisar efeitos sonoros | [#37](https://github.com/ES2-UFPI/WarTank/issues/37) | 2 | Antonio Carlos | -- 
-13 - Tech Art | Pesquisar modelos de props | [#38](https://github.com/ES2-UFPI/WarTank/issues/38) | 2 | Larissa Brasil | -- 
+12 - Tech Art | Pesquisar efeitos sonoros | [#37](https://github.com/ES2-UFPI/WarTank/issues/37) | 2 | Antonio Carlos | OK 
+13 - Tech Art | Pesquisar modelos de props | [#38](https://github.com/ES2-UFPI/WarTank/issues/38) | 2 | Larissa Brasil | OK 
 ... | ... | ... | ... | ... |  
 
 ## Avaliação do desempenho
