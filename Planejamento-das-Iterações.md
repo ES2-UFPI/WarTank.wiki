@@ -122,7 +122,7 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 8 - Tech Dev | Teste unitário ao sistema de movimentos do jogador | [#41](https://github.com/ES2-UFPI/WarTank/issues/41) | 5 | Paulo André | -- 
 9 - Tech Dev | Teste unitário ao sistema de disparo do tanque | [#42](https://github.com/ES2-UFPI/WarTank/issues/42) | 5 | Larissa Brasil | --
 10 - Tech Dev | Teste unitário ao comportamento do objeto do player | [#43](https://github.com/ES2-UFPI/WarTank/issues/43) | 5 | Antonio Carlos | --
-11 - Tech Dev | Implementar modelo definitivo da arena  | [#39](https://github.com/ES2-UFPI/WarTank/issues/39) | 5 | Antonio Lisbôa | --
+11 - Tech Dev | Implementar modelo definitivo da arena  | [#39](https://github.com/ES2-UFPI/WarTank/issues/39) | 5 | Antonio Lisbôa e Paulo André | --
 12 - Tech Art | Pesquisar efeitos sonoros | [#37](https://github.com/ES2-UFPI/WarTank/issues/37) | 2 | Antonio Carlos | OK 
 13 - Tech Art | Pesquisar modelos de props | [#38](https://github.com/ES2-UFPI/WarTank/issues/38) | 2 | Larissa Brasil | OK 
 ... | ... | ... | ... | ... |  
