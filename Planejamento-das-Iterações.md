@@ -114,14 +114,14 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | -- | --
 1 - Multijogador | Criar lógica de criar partidas | [#8](https://github.com/ES2-UFPI/WarTank/issues/8) | 5 | Isaac Augusto e Paulo André | OK 
 2 - Multijogador | Criar sistema para partidas online | [#21](https://github.com/ES2-UFPI/WarTank/issues/21) | 8 | Isaac Augusto | OK
-3 - Tech Dev | Criar Lobby para partida | [#15](https://github.com/ES2-UFPI/WarTank/issues/15) | 5 | Larissa Brasil | Adiado 
-4 - Tech Dev | Criar fim de partida | [#10](https://github.com/ES2-UFPI/WarTank/issues/10) | 3 | Isaac Augusto | Adiado 
+3 - Tech Dev | Criar Lobby para partida | [#15](https://github.com/ES2-UFPI/WarTank/issues/15) | 5 | Larissa Brasil | Não 
+4 - Tech Dev | Criar fim de partida | [#10](https://github.com/ES2-UFPI/WarTank/issues/10) | 3 | Isaac Augusto | Não 
 5 - Tech Dev | Criar Comportamento do objeto do jogador | [#22](https://github.com/ES2-UFPI/WarTank/issues/22) | 8 | Isaac Augusto e Antonio Lisbôa| OK 
 6 - Tech Dev | Criar setup da framework de testes do projeto | [#40](https://github.com/ES2-UFPI/WarTank/issues/40) | 8 | Antonio Lisbôa | OK 
 7 - Tech Dev | Implementar efeitos sonoros | [#11](https://github.com/ES2-UFPI/WarTank/issues/11) | 5 | Paulo André | OK 
-8 - Tech Dev | Teste unitário ao sistema de movimentos do jogador | [#41](https://github.com/ES2-UFPI/WarTank/issues/41) | 5 | Paulo André | -- 
-9 - Tech Dev | Teste unitário ao sistema de disparo do tanque | [#42](https://github.com/ES2-UFPI/WarTank/issues/42) | 5 | Larissa Brasil | --
-10 - Tech Dev | Teste unitário ao comportamento do objeto do player | [#43](https://github.com/ES2-UFPI/WarTank/issues/43) | 5 | Antonio Carlos | --
+8 - Tech Dev | Teste unitário ao sistema de movimentos do jogador | [#41](https://github.com/ES2-UFPI/WarTank/issues/41) | 5 | Paulo André | Não 
+9 - Tech Dev | Teste unitário ao sistema de disparo do tanque | [#42](https://github.com/ES2-UFPI/WarTank/issues/42) | 5 | Larissa Brasil | Não
+10 - Tech Dev | Teste unitário ao comportamento do objeto do player | [#43](https://github.com/ES2-UFPI/WarTank/issues/43) | 5 | Antonio Carlos | Não
 11 - Tech Dev | Implementar modelo definitivo da arena  | [#39](https://github.com/ES2-UFPI/WarTank/issues/39) | 5 | Antonio Lisbôa e Paulo André | OK
 12 - Tech Art | Pesquisar efeitos sonoros | [#37](https://github.com/ES2-UFPI/WarTank/issues/37) | 2 | Antonio Carlos | OK 
 13 - Tech Art | Pesquisar modelos de props | [#38](https://github.com/ES2-UFPI/WarTank/issues/38) | 2 | Larissa Brasil | OK 
@@ -131,20 +131,43 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 
 Membro | Desempenho | Avaliação
 -- | -- | --
-Antonio Lisbôa | -- | --
-Antonio Carlos | -- | --
-Paulo André | -- | --
-Isaac Augusto | -- | --
-Larissa Brasil | -- | --
+Antonio Lisbôa | 14.5/14.5 | 1.0
+Antonio Carlos | 2/7 | 1.0
+Paulo André | 10/15 | 1.0
+Isaac Augusto | 17.5/17.5 | 1.0
+Larissa Brasil | 2/12 | 1.0
 
 ##  Sprint Review
 ### Planejado
 
-...
+- Criar lógica de criar partidas 
+- Criar sistema para partidas online
+- Criar Lobby para partida
+- Criação de Menu da Partida
+- Criar fim de partida 
+- Criar Comportamento do objeto do jogador 
+- Criar setup da framework de testes do projeto
+- Implementar efeitos sonoros
+- Teste unitário ao sistema de movimentos do jogador
+- Teste unitário ao sistema de disparo do tanque
+- Teste unitário ao comportamento do objeto do player
+- Implementar modelo definitivo da arena
+- Pesquisar efeitos sonoros
+- Pesquisar modelos de props
+
 
 ### Implementado
 
-...
+- Criar lógica de criar partidas 
+- Criar sistema para partidas online
+- Criação de Menu da Partida
+- Criar Comportamento do objeto do jogador 
+- Criar setup da framework de testes do projeto
+- Implementar efeitos sonoros
+- Implementar modelo definitivo da arena
+- Pesquisar efeitos sonoros
+- Pesquisar modelos de props
+
 
 ## Sprint Retrospective
 ### Problemas
