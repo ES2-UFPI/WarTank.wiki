@@ -171,12 +171,10 @@ Larissa Brasil | 2/12 | 1.0
 
 ## Sprint Retrospective
 ### Problemas
-
-...
+- Foram encontrados diversos problemas para a montagem da integração contínua e os testes automatizados. 
 
 ### Ações
-
-...
+- Encontrar alguma ferramenta que contribua para a elaboração dos testes e da integração que ficaram pendentes.
 
 
 
