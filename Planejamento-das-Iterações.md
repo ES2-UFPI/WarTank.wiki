@@ -177,7 +177,61 @@ Larissa Brasil | 2/12 | 1.0
 - Encontrar alguma ferramenta que contribua para a elaboração dos testes e da integração que ficaram pendentes.
 
 
+# 3ª Iteração
 
+## Informações do Sprint
 
+Descrição | Valor
+-- | --
+Data de Início | 27/06/2022
+Data de Término | 06/10/2022
+Total de Pontos | ...
+Duração | 10 dias
+Líder | ...
 
+## Papéis 
 
+Papel | Nome
+-- | --
+Desenvolvedor e Avaliador | Antonio Lisbôa 
+Desenvolvedor e Avaliador | Antonio Carlos 
+Desenvolvedor e Avaliador | Paulo André
+Desenvolvedor e Avaliador | Isaac Augusto
+Desenvolvedor e Avaliador | Larissa Brasil
+
+## História Planejada do Sprint
+
+### História Planejada do Sprint</h2>
+
+Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
+-- | -- | -- | -- | -- | --
+1 - Tech Dev | Criar Lobby para partida | [#15](https://github.com/ES2-UFPI/WarTank/issues/15) | 5 | Larissa Brasil | 
+2 - Tech Dev | Criar fim de partida | [#10](https://github.com/ES2-UFPI/WarTank/issues/10) | 3 | Isaac Augusto | 
+3 - Tech Dev | Teste unitário ao sistema de movimentos do jogador | [#41](https://github.com/ES2-UFPI/WarTank/issues/41) | 5 | Paulo André | 
+4 - Tech Dev | Teste unitário ao sistema de disparo do tanque | [#42](https://github.com/ES2-UFPI/WarTank/issues/42) | 5 | Larissa Brasil | 
+5 - Tech Dev | Teste unitário ao comportamento do objeto do player | [#43](https://github.com/ES2-UFPI/WarTank/issues/43) | 5 | Antonio Carlos | 
+... | ... | ... | ... | ... |  
+
+## Avaliação do desempenho
+
+Membro | Desempenho | Avaliação
+-- | -- | --
+Antonio Lisbôa | ... | ...
+Antonio Carlos | ... | ...
+Paulo André | ... | ...
+Isaac Augusto | ... | ...
+Larissa Brasil | ... | ...
+
+##  Sprint Review
+### Planejado
+...
+
+### Implementado
+...
+
+## Sprint Retrospective
+### Problemas
+...
+
+### Ações
+...
