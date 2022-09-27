@@ -210,6 +210,7 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 3 - Tech Dev | Teste unitário ao sistema de movimentos do jogador | [#41](https://github.com/ES2-UFPI/WarTank/issues/41) | 5 | Paulo André | 
 4 - Tech Dev | Teste unitário ao sistema de disparo do tanque | [#42](https://github.com/ES2-UFPI/WarTank/issues/42) | 5 | Larissa Brasil | 
 5 - Tech Dev | Teste unitário ao comportamento do objeto do player | [#43](https://github.com/ES2-UFPI/WarTank/issues/43) | 5 | Antonio Carlos | 
+6 - Tech Dev | Resolver problema do mapa com os models não ser o default | [#55](https://github.com/ES2-UFPI/WarTank/issues/55) | 5 | Antonio Lisbôa |
 ... | ... | ... | ... | ... |  
 
 ## Avaliação do desempenho
