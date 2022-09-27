@@ -183,11 +183,11 @@ Larissa Brasil | 2/12 | 1.0
 
 Descrição | Valor
 -- | --
-Data de Início | 27/06/2022
+Data de Início | 27/09/2022
 Data de Término | 06/10/2022
 Total de Pontos | ...
-Duração | 10 dias
-Líder | ...
+Duração | 9 dias
+Líder | Antonio Carlos 
 
 ## Papéis 
 
