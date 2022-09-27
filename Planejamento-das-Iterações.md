@@ -205,7 +205,7 @@ Desenvolvedor e Avaliador | Larissa Brasil
 
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | -- | --
-1 - Tech Dev | Criar Lobby para partida | [#15](https://github.com/ES2-UFPI/WarTank/issues/15) | 5 | Larissa Brasil | 
+1 - Tech Dev | Criar Lobby para partida | [#15](https://github.com/ES2-UFPI/WarTank/issues/15) | 5 | Larissa Brasil e Isaac Augusto | 
 2 - Tech Dev | Criar fim de partida | [#10](https://github.com/ES2-UFPI/WarTank/issues/10) | 3 | Isaac Augusto | 
 3 - Tech Dev | Teste unitário ao sistema de movimentos do jogador | [#41](https://github.com/ES2-UFPI/WarTank/issues/41) | 5 | Paulo André | 
 4 - Tech Dev | Teste unitário ao sistema de disparo do tanque | [#42](https://github.com/ES2-UFPI/WarTank/issues/42) | 5 | Larissa Brasil | 
