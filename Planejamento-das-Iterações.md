@@ -216,7 +216,7 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 9 - Tech Dev | Realizar refactoring de movimentação do player | [#56](https://github.com/ES2-UFPI/WarTank/issues/56) | 5 | Larissa Brasil
 10 - Tech Dev | Refactoring para utilizar padrões de projeto | [#60](https://github.com/ES2-UFPI/WarTank/issues/60) | 3 | -
 11 - Tech Dev | Refactoring do mapa principal | [#62](https://github.com/ES2-UFPI/WarTank/issues/62) | 3 | Antonio Carlo
-11 - Tech Dev | Refactoring do script de som | [#61](https://github.com/ES2-UFPI/WarTank/issues/61) | 3 | Paulo André
+12 - Tech Dev | Refactoring do script de som | [#61](https://github.com/ES2-UFPI/WarTank/issues/61) | 3 | Paulo André
 ... | ... | ... | ... | ... |  
 
 ## Avaliação do desempenho
