@@ -214,7 +214,9 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 7 - Tech Dev | Adicionar lógica de câmera | [#58](https://github.com/ES2-UFPI/WarTank/issues/58) | 5 | Isaac Augusto
 8 - Tech Dev | Realizar refactoring do script de tiro | [#58](https://github.com/ES2-UFPI/WarTank/issues/57) | 3 | Antonio Lisbôa 
 9 - Tech Dev | Realizar refactoring de movimentação do player | [#56](https://github.com/ES2-UFPI/WarTank/issues/56) | 5 | Larissa Brasil
-10 - Tech Dev | Refactoring para utilizar padrões de projeto | [#60](https://github.com/ES2-UFPI/WarTank/issues/60) | - | -
+10 - Tech Dev | Refactoring para utilizar padrões de projeto | [#60](https://github.com/ES2-UFPI/WarTank/issues/60) | 3 | -
+11 - Tech Dev | Refactoring do mapa principal | [#62](https://github.com/ES2-UFPI/WarTank/issues/62) | 3 | Antonio Carlo
+11 - Tech Dev | Refactoring do script de som | [#61](https://github.com/ES2-UFPI/WarTank/issues/61) | 3 | Paulo André
 ... | ... | ... | ... | ... |  
 
 ## Avaliação do desempenho
