@@ -5,7 +5,7 @@ Data | Versão | Descrição | Ator
 09/08/2022 | 0.1 | Sprint 1: Planejamento | Isaac Augusto
 23/08/2022 | 0.2 | Sprint 1: Revisão e Retrospectiva | Isaac Augusto
 01/09/2022 | 0.3 | Sprint 2: Planejamento | Paulo André
-15/09/2022 | 0.3 | Sprint 2: Revisão e Retrospectiva | Paulo André
+15/09/2022 | 0.4 | Sprint 2: Revisão e Retrospectiva | Paulo André
 
 # 1ª Iteração
 
