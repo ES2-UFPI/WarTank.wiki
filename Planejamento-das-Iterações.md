@@ -206,18 +206,18 @@ Desenvolvedor e Avaliador | Larissa Brasil
 
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | -- | --
-1 - Tech Dev | Criar Lobby para partida | [#15](https://github.com/ES2-UFPI/WarTank/issues/15) | 5 | Larissa Brasil e Isaac Augusto | 
-2 - Tech Dev | Criar fim de partida | [#10](https://github.com/ES2-UFPI/WarTank/issues/10) | 3 | Isaac Augusto | 
-3 - Tech Dev | Teste unitário ao sistema de movimentos do jogador | [#41](https://github.com/ES2-UFPI/WarTank/issues/41) | -- | Paulo André | 
-4 - Tech Dev | Teste unitário ao sistema de disparo do tanque | [#42](https://github.com/ES2-UFPI/WarTank/issues/42) | -- | Larissa Brasil | 
-5 - Tech Dev | Teste unitário ao comportamento do objeto do player | [#43](https://github.com/ES2-UFPI/WarTank/issues/43) | -- | Antonio Carlos | 
-6 - Tech Dev | Resolver problema do mapa com os models não ser o default | [#55](https://github.com/ES2-UFPI/WarTank/issues/55) | 5 | Antonio Lisbôa |
-7 - Tech Dev | Adicionar lógica de câmera | [#58](https://github.com/ES2-UFPI/WarTank/issues/58) | 5 | Isaac Augusto
-8 - Tech Dev | Realizar refactoring do script de tiro | [#57](https://github.com/ES2-UFPI/WarTank/issues/57) | 3 | Antonio Lisbôa 
-9 - Tech Dev | Realizar refactoring de movimentação do player | [#56](https://github.com/ES2-UFPI/WarTank/issues/56) | 5 | Larissa Brasil
-10 - Tech Dev | Refactoring para utilizar padrões de projeto | [#60](https://github.com/ES2-UFPI/WarTank/issues/60) | 3 | -
-11 - Tech Dev | Refactoring do mapa principal | [#62](https://github.com/ES2-UFPI/WarTank/issues/62) | 3 | Antonio Carlos
-12 - Tech Dev | Refactoring do script de som | [#61](https://github.com/ES2-UFPI/WarTank/issues/61) | 3 | Paulo André
+1 - Tech Dev | Criar Lobby para partida | [#15](https://github.com/ES2-UFPI/WarTank/issues/15) | 5 | Larissa Brasil e Isaac Augusto | --
+2 - Tech Dev | Criar fim de partida | [#10](https://github.com/ES2-UFPI/WarTank/issues/10) | 3 | Isaac Augusto | OK
+3 - Tech Dev | Teste unitário ao sistema de movimentos do jogador | [#41](https://github.com/ES2-UFPI/WarTank/issues/41) | -- | Paulo André | --
+4 - Tech Dev | Teste unitário ao sistema de disparo do tanque | [#42](https://github.com/ES2-UFPI/WarTank/issues/42) | -- | Larissa Brasil | --
+5 - Tech Dev | Teste unitário ao comportamento do objeto do player | [#43](https://github.com/ES2-UFPI/WarTank/issues/43) | -- | Antonio Carlos | --
+6 - Tech Dev | Resolver problema do mapa com os models não ser o default | [#55](https://github.com/ES2-UFPI/WarTank/issues/55) | 5 | Antonio Lisbôa | OK
+7 - Tech Dev | Adicionar lógica de câmera | [#58](https://github.com/ES2-UFPI/WarTank/issues/58) | 5 | Isaac Augusto | OK
+8 - Tech Dev | Realizar refactoring do script de tiro | [#57](https://github.com/ES2-UFPI/WarTank/issues/57) | 3 | Antonio Lisbôa | --
+9 - Tech Dev | Realizar refactoring de movimentação do player | [#56](https://github.com/ES2-UFPI/WarTank/issues/56) | 5 | Larissa Brasil | OK
+10 - Tech Dev | Refactoring para utilizar padrões de projeto | [#60](https://github.com/ES2-UFPI/WarTank/issues/60) | 3 | Isaac Augusto e Paulo André | --
+11 - Tech Dev | Refactoring do mapa principal | [#62](https://github.com/ES2-UFPI/WarTank/issues/62) | 3 | Antonio Carlos | OK
+12 - Tech Dev | Refactoring do script de som | [#61](https://github.com/ES2-UFPI/WarTank/issues/61) | 3 | Paulo André | --
 ... | ... | ... | ... | ... |  
 
 ## Avaliação do desempenho
