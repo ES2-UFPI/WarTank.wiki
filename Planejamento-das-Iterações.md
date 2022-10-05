@@ -6,6 +6,7 @@ Data | Versão | Descrição | Ator
 23/08/2022 | 0.2 | Sprint 1: Revisão e Retrospectiva | Isaac Augusto
 01/09/2022 | 0.3 | Sprint 2: Planejamento | Paulo André
 15/09/2022 | 0.4 | Sprint 2: Revisão e Retrospectiva | Paulo André
+05/10/2022 | 0.5 | Sprint 2: Revisão e Retrospectiva | Antonio Lisbôa  
 
 # 1ª Iteração
 
@@ -242,14 +243,35 @@ Larissa Brasil | 5/5 | 1.0
 
 ##  Sprint Review
 ### Planejado
-...
+
+- Criar Lobby para partida
+- Criar Lobby para partida
+- Teste unitário ao sistema de movimentos do jogador
+- Teste unitário ao sistema de disparo do tanque
+- Teste unitário ao comportamento do objeto do player
+- Resolver problema do mapa com os models não ser o default
+- Adicionar lógica de câmera
+- Realizar refactoring do script de tiro
+- Realizar refactoring de movimentação do player
+- Refactoring para utilizar padrões de projeto
+- Refactoring do mapa principal
+- Refactoring do script de som
 
 ### Implementado
-...
+
+- Criar Lobby para partida
+- Criar Lobby para partida
+- Resolver problema do mapa com os models não ser o default
+- Adicionar lógica de câmera
+- Realizar refactoring do script de tiro
+- Realizar refactoring de movimentação do player
+- Refactoring para utilizar padrões de projeto
+- Refactoring do mapa principal
+- Refactoring do script de som
 
 ## Sprint Retrospective
 ### Problemas
-...
+- Encontramos alguns bugs relacionados ao funcionamento do mapa principal(colisão entre os modelos, problemas de performance, entre outros), além disso, por causa do tempos mais curto da sprint foi necessário despriorizar a parte dos testes automatizados, pois tivemos muitos problemas.  
 
 ### Ações
-...
+- Continuar procurando ferramentas que auxiliem a parte de integração contínua e testes automatizados para Unity. Além disso, poderíamos implementar de outra forma a nossa colisão entre os objetos pensando em uma melhor performance. 
