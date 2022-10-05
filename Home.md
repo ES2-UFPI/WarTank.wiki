@@ -36,3 +36,6 @@ Ao começar uma partida o jogador vai atacar seus inimigos e tentar se protejer 
 * [Como importar modelos para o projeto Unity](https://github.com/ES2-UFPI/WarTank/wiki/Tutoriais#como-importar-modelo-no-projeto-unity)
 * [Como criar o primeiro projeto Unity](https://github.com/ES2-UFPI/WarTank/wiki/Tutoriais#como-criar-o-primeiro-projeto-unity)
 * [Como colocar áudio em objetos de um projeto Unity](https://github.com/ES2-UFPI/WarTank/wiki/Tutoriais#como-colocar-áudio-em-objetos-de-um-projeto-unity)
+
+### Executar o Jogo
+* [Como Executar o Jogo](https://github.com/ES2-UFPI/WarTank/wiki/Como-executar-o-jogo)
