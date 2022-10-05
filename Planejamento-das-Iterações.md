@@ -234,11 +234,11 @@ Paulo André | Refactoring do script de som | [#51](https://github.com/ES2-UFPI/
 
 Membro | Desempenho | Avaliação
 -- | -- | --
-Antonio Lisbôa | ... | ...
-Antonio Carlos | ... | ...
-Paulo André | ... | ...
-Isaac Augusto | ... | ...
-Larissa Brasil | ... | ...
+Antonio Lisbôa | 8/8 | 1.0
+Antonio Carlos | 3/3 | 1.0
+Paulo André | 4.5/4.5 | 1.0
+Isaac Augusto | 6.5/6.5 | 1.0
+Larissa Brasil | 5/5 | 1.0
 
 ##  Sprint Review
 ### Planejado
