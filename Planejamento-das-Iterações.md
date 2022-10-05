@@ -186,7 +186,7 @@ Descrição | Valor
 -- | --
 Data de Início | 27/09/2022
 Data de Término | 06/10/2022
-Total de Pontos | ...
+Total de Pontos | 35
 Duração | 9 dias
 Líder | Antonio Carlos 
 
@@ -219,6 +219,16 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 11 - Tech Dev | Refactoring do mapa principal | [#62](https://github.com/ES2-UFPI/WarTank/issues/62) | 3 | Antonio Carlos | OK
 12 - Tech Dev | Refactoring do script de som | [#61](https://github.com/ES2-UFPI/WarTank/issues/61) | 3 | Paulo André | OK
 ... | ... | ... | ... | ... |  
+
+### Histórias de Refactor do Sprint</h2>
+
+Membro | Atividade | Issue | Pull Request 
+-- | -- | -- | --
+Antonio Lisbôa | Realizar refactoring do script de tiro | [#57](https://github.com/ES2-UFPI/WarTank/issues/57) | [#68](https://github.com/ES2-UFPI/WarTank/pull/68)
+Antonio Carlos | Refactoring do mapa principal | [#62](https://github.com/ES2-UFPI/WarTank/issues/62) |[#67](https://github.com/ES2-UFPI/WarTank/pull/67)
+Isaac Augusto | Refactoring para utilizar padrões de projeto | [#60](https://github.com/ES2-UFPI/WarTank/issues/60) | [#70](https://github.com/ES2-UFPI/WarTank/pull/70)
+Larissa Brasil | Realizar refactoring de movimentação do player | [#56](https://github.com/ES2-UFPI/WarTank/issues/56) | [#65](https://github.com/ES2-UFPI/WarTank/pull/65)
+Paulo André | Refactoring do script de som | [#51](https://github.com/ES2-UFPI/WarTank/issues/51)| [#69](https://github.com/ES2-UFPI/WarTank/pull/69)
 
 ## Avaliação do desempenho
 
