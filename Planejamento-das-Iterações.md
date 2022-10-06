@@ -269,6 +269,10 @@ Larissa Brasil | 5/5 | 1.0
 - Refactoring do mapa principal
 - Refactoring do script de som
 
+## Padrão de projeto
+Object pool - Se baseia em guardar e reutilizar instancias de objetos frequentemente criado para assim evitar spikes de memória causados pela alocação de criação de objetos.
+É utilizado na criação do player.
+
 ## Sprint Retrospective
 ### Problemas
 - Encontramos alguns bugs relacionados ao funcionamento do mapa principal(colisão entre os modelos, problemas de performance, entre outros), além disso, por causa do tempos mais curto da sprint foi necessário despriorizar a parte dos testes automatizados, pois tivemos muitos problemas.  
