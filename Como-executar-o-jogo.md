@@ -4,7 +4,7 @@ O jogo é um arquivo alto executavel, sendo assim, antes de começar a jogar é 
 
 ## Download do Executavel
 - [Mac](https://drive.google.com/drive/folders/1xrPToEfjwnx7Sj32Z4mk8pwqRgM9RwSs?usp=sharing)
-- [Windows](https://drive.google.com/file/d/10KiDpuTQpFqjr2jkFUlYQumecDpRwUVk/view?usp=sharing)
+- [Windows](https://drive.google.com/file/d/16Kx2l4X4v1Yf-tL-GDOTHdTlDsjSgBw1/view?usp=sharing)
 
 ## Iniciar o Jogo
 
