@@ -271,7 +271,7 @@ Larissa Brasil | 5/5 | 1.0
 
 ## Padrão de projeto  
 Object pool: Se baseia em guardar e reutilizar instancias de objetos frequentemente criado para assim evitar spikes de memória causados pela alocação de criação de objetos.  
-É utilizado na criação do player.
+É usado nas balas do tanque: [Link do PR](https://github.com/ES2-UFPI/WarTank/pull/70)
 
 ## Sprint Retrospective
 ### Problemas
