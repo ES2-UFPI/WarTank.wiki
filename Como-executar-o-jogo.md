@@ -14,3 +14,7 @@ Após baixar o arquivo executavel compativel com o seu sistema sega os passos ab
 2. Preencher o seu nome no jogo como na imagem abaixo; 
 ![image](https://user-images.githubusercontent.com/41867280/194137615-05b90dd1-9c01-4cf8-bf4c-877ff4533791.png)
 3. Clicar no botão _Join_ para entrar em uma partida. 
+
+## Vídeo da Gameplay
+
+https://youtu.be/bC6BB_c0yDg
